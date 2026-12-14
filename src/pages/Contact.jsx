@@ -105,7 +105,7 @@ export default function Contact() {
                   <div className="contact-detail-icon"><Mail size={18} /></div>
                   <div>
                     <h5>Email</h5>
-                    <p>Logistiqo@gmail.com</p>
+                    <p>logitstiqo@gmail.com</p>
                   </div>
                 </div>
                 <div className="contact-detail">

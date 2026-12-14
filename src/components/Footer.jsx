@@ -94,7 +94,7 @@ export default function Footer() {
             </div>
             <div className="footer-contact-item">
               <Mail size={15} />
-              <span>Logistiqo@gmail.com</span>
+              <span>logitstiqo@gmail.com</span>
             </div>
             <div className="footer-contact-item">
               <Clock size={15} />
